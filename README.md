@@ -5,7 +5,7 @@ Homebrew tap for **[Anonymizer](https://github.com/arcane-tl/anonymizer)**.
 | Install | Result |
 |---------|--------|
 | `brew install anonymizer` | CLI: **`anonymize`** |
-| `brew install --cask anonymizer` | App: **`Anonymizer.app`** in `/Applications` |
+| `brew install --cask anonymizer-app` | App: **`Anonymizer.app`** in `/Applications` (also installs the CLI) |
 
 ## Full Mac setup
 
@@ -13,9 +13,14 @@ Homebrew tap for **[Anonymizer](https://github.com/arcane-tl/anonymizer)**.
 brew tap arcane-tl/anonymizer
 brew trust arcane-tl/anonymizer    # Homebrew 6+ (once)
 brew install anonymizer
-brew install --cask anonymizer
-
+brew install --cask anonymizer-app   # also installs the CLI
 anonymize doctor
+```
+
+Upgrade:
+
+```bash
+brew update && brew upgrade anonymizer anonymizer-app
 ```
 
 ### Trust (Homebrew 6+)
