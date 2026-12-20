@@ -15,9 +15,9 @@ class Anonymizer < Formula
   license "MIT"
 
   # update-for-release.sh rewrites url / sha256 / version at publish time.
-  url "https://github.com/arcane-tl/anonymizer/archive/refs/tags/v1.5.1.tar.gz"
-  sha256 "750ea90015d99be34838205b8dca13d6937e49454da7c839936732d979b5bce7"
-  version "1.5.1"
+  url "https://github.com/arcane-tl/anonymizer/archive/refs/tags/v1.5.2.tar.gz"
+  sha256 "eff5102759ad31b6d550badd58d3fb0f7f73ce02ccf2810bd97e8aff5dbbb6ae"
+  version "1.5.2"
 
   head "https://github.com/arcane-tl/anonymizer.git", branch: "main"
 
